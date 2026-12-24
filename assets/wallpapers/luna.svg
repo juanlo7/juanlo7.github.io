@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <title>Degradado Luna — the Luna desktop gradient</title>
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d3a86"/><stop offset="45%" stop-color="#1b56b0"/>
+      <stop offset="100%" stop-color="#3a7bd0"/>
+    </linearGradient>
+    <radialGradient id="lv" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000018" stop-opacity="0.32"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#lg)"/>
+  <rect width="1600" height="1000" fill="url(#lv)"/>
+</svg>

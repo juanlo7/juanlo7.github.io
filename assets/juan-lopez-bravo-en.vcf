@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:López Bravo;Juan;;;
+FN:Juan López Bravo
+TITLE:Software Engineer
+EMAIL;TYPE=INTERNET,PREF:jlopezbravo.pro@gmail.com
+TEL;TYPE=CELL:+34622270118
+ADR;TYPE=HOME:;;;Murcia;;;Spain
+URL:https://juanlo7.github.io
+item1.URL:https://www.linkedin.com/in/juanlopezbravo
+item1.X-ABLabel:LinkedIn
+item2.URL:https://github.com/juanlo7
+item2.X-ABLabel:GitHub
+END:VCARD

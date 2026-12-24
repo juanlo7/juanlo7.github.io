@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <title>Atardecer — the same hills at dusk</title>
+  <defs>
+    <linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#101a3f"/>
+      <stop offset="30%"  stop-color="#27356e"/>
+      <stop offset="58%"  stop-color="#6b4a84"/>
+      <stop offset="80%"  stop-color="#c2707a"/>
+      <stop offset="100%" stop-color="#f0a86a"/>
+    </linearGradient>
+    <linearGradient id="dhillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4c4a6e"/><stop offset="100%" stop-color="#2e2c4a"/>
+    </linearGradient>
+    <linearGradient id="dhillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3a5c"/><stop offset="100%" stop-color="#1e1e36"/>
+    </linearGradient>
+    <linearGradient id="dhillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#262742"/><stop offset="100%" stop-color="#101022"/>
+    </linearGradient>
+    <radialGradient id="dsun" cx="0.72" cy="0.62" r="0.34">
+      <stop offset="0%" stop-color="#ffd9a0" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#ff9a5c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ff9a5c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dsoft" x="-30%" y="-60%" width="160%" height="260%"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#dsky)"/>
+  <rect width="1600" height="1000" fill="url(#dsun)"/>
+  <ellipse cx="1150" cy="330" rx="230" ry="26" fill="#ffc48c" opacity="0.28" filter="url(#dsoft)"/>
+  <ellipse cx="420"  cy="270" rx="200" ry="22" fill="#e6a0b0" opacity="0.2"  filter="url(#dsoft)"/>
+  <path d="M0 592 C 210 560, 430 604, 700 586 C 940 570, 1180 596, 1600 560 L1600 1000 L0 1000 Z" fill="url(#dhillFar)" opacity="0.9"/>
+  <path d="M0 700 C 260 610, 560 666, 880 640 C 1140 618, 1360 654, 1600 626 L1600 1000 L0 1000 Z" fill="url(#dhillMid)"/>
+  <path d="M0 860 C 300 726, 700 790, 1040 748 C 1300 716, 1440 742, 1600 720 L1600 1000 L0 1000 Z" fill="url(#dhillNear)"/>
+</svg>

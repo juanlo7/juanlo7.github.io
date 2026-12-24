@@ -1,0 +1,132 @@
+WEBVTT
+
+1
+00:00:00.620 --> 00:00:05.250 line:6% size:94% align:center
+Vous passez vingt minutes
+à choisir quoi regarder.
+
+2
+00:00:06.290 --> 00:00:09.450 line:6% size:94% align:center
+Et vous regardez… rien.
+
+3
+00:00:11.240 --> 00:00:16.130 line:6% size:94% align:center
+Cinq applis. Dix mille titres.
+Zéro décision.
+
+4
+00:00:16.130 --> 00:00:20.460 line:6% size:94% align:center
+Ce n’est pas un problème de contenu.
+C’est un problème de choix.
+
+5
+00:00:21.710 --> 00:00:23.550 line:6% size:94% align:center
+Voici FireDrift.
+
+6
+00:00:23.600 --> 00:00:29.570 line:6% size:94% align:center
+Deux façons de choisir le film du soir sur
+Fire TV : un flux piloté à la télécommande…
+
+7
+00:00:29.570 --> 00:00:31.470 line:6% size:94% align:center
+…et un majordome IA à qui vous parlez.
+
+8
+00:00:33.120 --> 00:00:38.750 line:6% size:94% align:center
+Un titre, en plein écran.
+Droite : j’aime. Gauche : passer.
+
+9
+00:00:39.440 --> 00:00:44.400 line:6% size:94% align:center
+Chaque touche lui apprend vos goûts.
+Sans connexion.
+
+10
+00:00:44.490 --> 00:00:46.400 line:6% size:94% align:center
+Trouvé ? Appuyez sur OK.
+
+11
+00:00:46.950 --> 00:00:52.180 line:6% size:94% align:center
+Watch now ouvre l’appli qui le
+propose, parmi vos services.
+
+12
+00:00:53.330 --> 00:01:01.150 line:6% size:94% align:center
+Conçue pour la télé : une affiche en mémoire,
+les flèches sur chaque écran, sous Vega OS.
+
+13
+00:01:01.340 --> 00:01:03.890 line:6% size:94% align:center
+Mais le flux, c’est la partie facile.
+
+14
+00:01:04.970 --> 00:01:07.460 line:6% size:94% align:center
+Toujours indécis ? Voici votre majordome.
+
+15
+00:01:09.300 --> 00:01:11.200 line:6% size:94% align:center
+Appuyez sur « Surprise me ».
+
+16
+00:01:13.290 --> 00:01:18.940 line:6% size:94% align:center
+« Et celle-ci ? Une série à suspense
+astucieuse, pleine de rebondissements. »
+
+17
+00:01:19.340 --> 00:01:25.430 line:6% size:94% align:center
+Il choisit un titre, vous dit pourquoi,
+et les choix changent à chaque réponse.
+
+18
+00:01:27.590 --> 00:01:33.300 line:6% size:94% align:center
+Demandez « quelque chose de plus léger »…
+et il modifie vos goûts. En direct.
+
+19
+00:01:33.420 --> 00:01:35.670 line:6% size:94% align:center
+Avec un bouton Annuler.
+Vous gardez la main.
+
+20
+00:01:37.360 --> 00:01:40.910 line:6% size:94% align:center
+Il écoute. Il réfléchit. Il parle.
+
+21
+00:01:40.910 --> 00:01:43.750 line:6% size:94% align:center
+Et chaque geste tombe sur le mot juste.
+
+22
+00:01:45.550 --> 00:01:51.220 line:6% size:94% align:center
+Sous le capot : un agent Strands sur
+Bedrock AgentCore, avec Claude Haiku.
+
+23
+00:01:51.220 --> 00:01:58.030 line:6% size:94% align:center
+Transcribe vous entend. Polly parle,
+et ses marques vocales pilotent l’animation.
+
+24
+00:01:58.550 --> 00:02:03.090 line:6% size:94% align:center
+AgentCore Gateway transforme
+nos Lambdas en outils.
+
+25
+00:02:04.280 --> 00:02:10.560 line:6% size:94% align:center
+Le modèle n’invente jamais un titre :
+TMDB confirme chaque choix.
+
+26
+00:02:10.830 --> 00:02:15.900 line:6% size:94% align:center
+Et le flux n’appelle jamais de LLM.
+Rapide et économique.
+
+27
+00:02:17.240 --> 00:02:20.400 line:6% size:94% align:center
+Arrêtez de faire défiler.
+Commencez à regarder. FireDrift.
+
+28
+00:02:20.950 --> 00:02:27.590 line:6% size:94% align:center
+Conçu pour l’Amazon Developer Hackathon.
+Open source, sur Fire TV.

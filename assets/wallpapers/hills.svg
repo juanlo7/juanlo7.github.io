@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <title>Colinas — rolling hills under a summer sky</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#1b4d9e"/>
+      <stop offset="26%"  stop-color="#2f6cc0"/>
+      <stop offset="52%"  stop-color="#5a97da"/>
+      <stop offset="76%"  stop-color="#8fbeec"/>
+      <stop offset="100%" stop-color="#c3ddf5"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#8fb85e"/>
+      <stop offset="100%" stop-color="#5d8c38"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%"   stop-color="#9ac45f"/>
+      <stop offset="45%"  stop-color="#6ea23c"/>
+      <stop offset="100%" stop-color="#3f6d24"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0.1" y1="0" x2="0.7" y2="1">
+      <stop offset="0%"   stop-color="#a6d066"/>
+      <stop offset="38%"  stop-color="#77ad42"/>
+      <stop offset="100%" stop-color="#33601d"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#d8ecab" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d8ecab" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.72" cy="0.16" r="0.5">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="60%"  stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-60%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="softer" x="-30%" y="-60%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+    <filter id="grass" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.10"/></feComponentTransfer>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect width="1600" height="1000" fill="url(#sun)"/>
+
+  <g opacity="0.92">
+    <ellipse cx="300" cy="190" rx="190" ry="44" fill="#fff" opacity="0.55" filter="url(#softer)"/>
+    <ellipse cx="420" cy="165" rx="130" ry="34" fill="#fff" opacity="0.62" filter="url(#soft)"/>
+    <ellipse cx="1180" cy="245" rx="215" ry="42" fill="#fff" opacity="0.42" filter="url(#softer)"/>
+    <ellipse cx="1290" cy="218" rx="120" ry="30" fill="#fff" opacity="0.52" filter="url(#soft)"/>
+    <ellipse cx="760"  cy="120" rx="160" ry="26" fill="#fff" opacity="0.3"  filter="url(#softer)"/>
+    <ellipse cx="120"  cy="330" rx="180" ry="30" fill="#fff" opacity="0.26" filter="url(#softer)"/>
+    <ellipse cx="1500" cy="150" rx="150" ry="28" fill="#fff" opacity="0.3"  filter="url(#soft)"/>
+  </g>
+
+  <path d="M0 592 C 210 560, 430 604, 700 586 C 940 570, 1180 596, 1600 560 L1600 1000 L0 1000 Z" fill="url(#hillFar)" opacity="0.85"/>
+  <path d="M0 592 C 210 560, 430 604, 700 586 C 940 570, 1180 596, 1600 560" fill="none" stroke="#cfe6a4" stroke-width="3" opacity="0.5"/>
+
+  <path d="M0 700 C 260 610, 560 666, 880 640 C 1140 618, 1360 654, 1600 626 L1600 1000 L0 1000 Z" fill="url(#hillMid)"/>
+  <path d="M0 700 C 260 610, 560 666, 880 640 C 1140 618, 1360 654, 1600 626 L1600 690 C 1360 716, 1140 682, 880 704 C 560 730, 260 676, 0 762 Z" fill="url(#crest)"/>
+
+  <path d="M0 860 C 300 726, 700 790, 1040 748 C 1300 716, 1440 742, 1600 720 L1600 1000 L0 1000 Z" fill="url(#hillNear)"/>
+  <path d="M0 860 C 300 726, 700 790, 1040 748 C 1300 716, 1440 742, 1600 720 L1600 786 C 1440 806, 1300 782, 1040 812 C 700 854, 300 792, 0 924 Z" fill="url(#crest)" opacity="0.75"/>
+
+  <g filter="url(#grass)">
+    <path d="M0 860 C 300 726, 700 790, 1040 748 C 1300 716, 1440 742, 1600 720 L1600 1000 L0 1000 Z" fill="#2c5418"/>
+  </g>
+
+  <rect width="1600" height="1000" fill="#0a2a55" opacity="0.06"/>
+</svg>
